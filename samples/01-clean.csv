@@ -1,0 +1,4 @@
+event_id,day,kind,amount_inr
+ORD-101,2026-12-01,order,1200.00
+ORD-102,2026-12-01,order,850.00
+RET-101,2026-12-01,return,150.00
